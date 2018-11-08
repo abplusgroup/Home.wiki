@@ -18,6 +18,10 @@
 
 期间有任何疑问都可以在QQ群或者对应issue下进行讨论。
 
+### 查看英文
+如图，直接在微软官网的文档页面上，默认启用的，鼠标悬停在一个句子上，会显示原英文。  
+![sample](/abplusgroup/Home/blob/master/sample_for_source.png?raw=true )
+
 ### 第一期工作范围
 
 1. [Asp.Net Core Mvc 相关文档](https://docs.microsoft.com/zh-cn/aspnet/core/?view=aspnetcore-2.1)
