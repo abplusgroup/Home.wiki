@@ -33,10 +33,10 @@
 * [Entity Framework Core 相关文档](https://docs.microsoft.com/zh-cn/ef/core/)：  
   1. [新增功能](https://docs.microsoft.com/zh-cn/ef/core/what-is-new/)，未开始
   1. [入门](https://docs.microsoft.com/zh-cn/ef/core/get-started/)，未开始
-  1. [创建模型](https://docs.microsoft.com/zh-cn/ef/core/modeling/)，未开始
+  1. [创建模型](https://docs.microsoft.com/zh-cn/ef/core/modeling/)，_进行中_
   1. [管理数据库架构](https://docs.microsoft.com/zh-cn/ef/core/managing-schemas/)，**已完成**[PR](https://github.com/aspnet/EntityFramework.Docs.zh-cn/pull/20)。
   1. [查询数据](https://docs.microsoft.com/zh-cn/ef/core/querying/)，**已完成**[PR](https://github.com/aspnet/EntityFramework.Docs.zh-cn/pull/21)。
-  1. [保存数据](https://docs.microsoft.com/zh-cn/ef/core/saving/)，_进行中_
+  1. [保存数据](https://docs.microsoft.com/zh-cn/ef/core/saving/)，**已完成**[PR](https://github.com/aspnet/EntityFramework.Docs.zh-cn/pull/23)
   1. [数据库提供程序](https://docs.microsoft.com/zh-cn/ef/core/providers/)，未开始
   1. [命令行参考](https://docs.microsoft.com/zh-cn/ef/core/miscellaneous/cli/)，未开始
   1. [杂项](https://docs.microsoft.com/zh-cn/ef/core/miscellaneous/connection-strings)，包括[支持的.Net实现](https://docs.microsoft.com/zh-cn/ef/core/platforms/)与[工具和扩展](https://docs.microsoft.com/zh-cn/ef/core/extensions/)，未开始
